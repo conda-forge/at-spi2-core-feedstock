@@ -33,6 +33,7 @@ requirements:
     - dbus                   # [build_platform != target_platform]
     - glib                   # [build_platform != target_platform]
     - gobject-introspection  # [build_platform != target_platform]
+    - libsystemd             # [build_platform != target_platform]
     - libxml2-devel          # [build_platform != target_platform]
     - xorg-libx11            # [build_platform != target_platform]
     - xorg-libxi             # [build_platform != target_platform]
@@ -42,6 +43,7 @@ requirements:
     - dbus
     - glib
     - gobject-introspection
+    - libsystemd
     - libxml2-devel
     - xorg-libx11
     - xorg-libxi
