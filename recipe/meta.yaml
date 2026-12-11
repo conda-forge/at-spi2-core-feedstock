@@ -1,20 +1,19 @@
 # Prior to conda-forge, Copyright 2014-2018 Peter Williams and collaborators.
 # This file is licensed under a 3-clause BSD license; see LICENSE.txt.
 
-{% set name = "at-spi2-core" %}
-{% set version = "2.58.3" %}
+{% set version = "2.62.2" %}
 {% set version_majmin = '.'.join(version.split('.', 2)[:2]) %}
 
 package:
-  name: {{ name|lower }}
+  name: at-spi2-core
   version: {{ version }}
 
 source:
-  url: https://download.gnome.org/sources/{{ name }}/{{ version_majmin }}/{{ name }}-{{ version }}.tar.xz
-  sha256: b0fabea6c9742eda8c9c675f9b8c1d1babba1da82da03ea1103710233717c1b0
+  url: https://download.gnome.org/sources/at-spi2-core/{{ version_majmin }}/at-spi2-core-{{ version }}.tar.xz
+  sha256: 7ce81820ddf873b8d930177e0790f730f60d22d8e0acee9ba8f75d8202598de3
 
 build:
-  number: 1
+  number: 0
   skip: true  # [not linux]
   run_exports:
     - {{ pin_subpackage('at-spi2-core', max_pin='x.x') }}
@@ -34,6 +33,7 @@ requirements:
     - dbus                   # [build_platform != target_platform]
     - glib                   # [build_platform != target_platform]
     - gobject-introspection  # [build_platform != target_platform]
+    - libsystemd             # [build_platform != target_platform]
     - libxml2-devel          # [build_platform != target_platform]
     - xorg-libx11            # [build_platform != target_platform]
     - xorg-libxi             # [build_platform != target_platform]
@@ -43,6 +43,7 @@ requirements:
     - dbus
     - glib
     - gobject-introspection
+    - libsystemd
     - libxml2-devel
     - xorg-libx11
     - xorg-libxi
