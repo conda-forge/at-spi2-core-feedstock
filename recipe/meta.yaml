@@ -1,7 +1,7 @@
 # Prior to conda-forge, Copyright 2014-2018 Peter Williams and collaborators.
 # This file is licensed under a 3-clause BSD license; see LICENSE.txt.
 
-{% set version = "2.60.3" %}
+{% set version = "2.62.2" %}
 {% set version_majmin = '.'.join(version.split('.', 2)[:2]) %}
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://download.gnome.org/sources/at-spi2-core/{{ version_majmin }}/at-spi2-core-{{ version }}.tar.xz
-  sha256: 21056bc04e43e8ed34fdafd916a0ddcc29ec03a4ce6cf5aacac1ddf6ef185ef7
+  sha256: 7ce81820ddf873b8d930177e0790f730f60d22d8e0acee9ba8f75d8202598de3
 
 build:
   number: 0
